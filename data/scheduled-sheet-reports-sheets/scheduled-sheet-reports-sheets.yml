@@ -1,0 +1,11 @@
+name: "Scheduled Sheet Reports"
+description: "Scheduled Sheet Reports delivers a range, a tab or the whole spreadsheet at the times you set: every few hours during work hours, daily, on chosen weekdays, or monthly. Each report can be a formatted table in the message body, a PDF, an Excel file, a CSV, or any mix. Pause any report, or stop them all, in one click. Free trial, then $6.99/mo or $59/yr."
+source_url: "https://addons.greatwork.company/sheets-email-reports"
+category: "Workflow Apps"
+tags:
+  - "paid"
+  - "workflow-automation"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nScheduled Sheet Reports delivers a range, a tab or the whole spreadsheet at the times you set: every few hours during work hours, daily, on chosen weekdays, or monthly. Each report can be a formatted table in the message body, a PDF, an Excel file, a CSV, or any mix. Pause any report, or stop them all, in one click. Free trial, then $6.99/mo or $59/yr.\n\n## Features\n\n- Email a range (A1:F40), an open range that grows with new rows, one tab, or every visible tab\n- Deliver as an inline formatted table, a PDF, an Excel (.xlsx) file, a CSV, or any mix\n- Schedules: every few hours during work hours, daily, chosen weekdays or monthly, in the spreadsheet's time zone\n- Keeps cell colors, bold text and alignment in the inline table; PDF in portrait or landscape, Letter or A4\n\n## Pricing\n\nFree trial of 20 scheduled sends or 14 days, whichever comes first, then $6.99/mo or $59/yr.\n\n## Links\n\n- Website: <https://addons.greatwork.company/sheets-email-reports>\n"
+updated_at: "2026-12-30 08:15"
