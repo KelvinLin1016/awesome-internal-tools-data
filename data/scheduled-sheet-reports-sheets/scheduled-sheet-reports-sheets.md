@@ -11,8 +11,8 @@ Scheduled Sheet Reports delivers a range, a tab or the whole spreadsheet at the 
 
 ## Pricing
 
-Paid. Starts at $6.99/mo.
+Free trial of 20 scheduled sends or 14 days, whichever comes first, then $6.99/mo or $59/yr.
 
 ## Links
 
-- Website: <https://addons.greatwork.company/sheets-email-reports?ref=everworks>
+- Website: <https://addons.greatwork.company/sheets-email-reports>
